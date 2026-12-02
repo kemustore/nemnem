@@ -1797,7 +1797,7 @@ Pages.settings = function (root) {
           '<h3>⚙ التحكم</h3>' +
           '<div class="set-row"><div><label>الموسيقى</label><span class="hint">تشغيل/إيقاف</span></div><button class="switch" id="set-music" role="switch"></button></div>' +
           '<div class="set-row"><div><label>المؤثرات</label><span class="hint">جزيئات وقلوب وحركات</span></div><button class="switch" id="set-fx" role="switch"></button></div>' +
-          '<div class="field" style="margin-top:14px"><label>كلمة سر الغرفة السرية</label><input id="set-password" type="text"><span class="hint" style="font-size:.72rem;color:var(--muted)">حماية محلية فقط — ليست تشفيرًا.</span></div>' +
+          '<div class="field" style="margin-top:14px"><label>كلمة سر الغرفة السرية</label><input id="set-password" type="text"><span class="hint" style="font-size:.72rem;color:var(--muted)"></span></div>' +
         '</div>' +
         '<div class="set-card">' +
           '<h3>🗂 المحتوى</h3>' +
@@ -1819,7 +1819,7 @@ Pages.settings = function (root) {
     '</section>';
 
   document.getElementById('set-name').value = s.name || 'ڤيولا';
-  document.getElementById('set-date').value = s.startDate || '2023-02-14';
+  document.getElementById('set-date').value = s.startDate || '2026-12-01';
   document.getElementById('set-password').value = s.secretPassword || 'violet';
 
   document.getElementById('set-name').addEventListener('change', function (e) {
@@ -1833,7 +1833,7 @@ Pages.settings = function (root) {
   });
   document.getElementById('set-password').addEventListener('change', function (e) {
     var v = e.target.value.trim();
-    if (v.length < 3) { toast('3 حروف على الأقل', 'err'); e.target.value = s.secretPassword || 'violet'; return; }
+    if (v.length < 3) { toast('3 حروف على الأقل', 'err'); e.target.value = s.secretPassword || 'نمنم'; return; }
     App.saveSettings({ secretPassword: v });
     toast('اتغيرت كلمة السر 🔐', 'ok');
   });
