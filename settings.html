@@ -1,0 +1,116 @@
+<!-- pages/settings.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1a0a2b">
+<title>Settings — VIOLA</title>
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="settings" data-root="../">
+<header id="site-nav"></header>
+
+<main class="page">
+  <section class="page-head">
+    <p class="eyebrow">PAGE 11 — SETTINGS</p>
+    <h1 class="page-title">الإعدادات</h1>
+    <p class="page-sub">ظبطي العالم على مزاجك — كل حاجة بتتحفظ في المتصفح.</p>
+  </section>
+
+  <section class="section">
+    <div class="settings-grid">
+
+      <!-- Identity -->
+      <div class="set-card">
+        <h3>💜 الهوية</h3>
+        <div class="field">
+          <label for="set-name">الاسم المعروض</label>
+          <input id="set-name" type="text" placeholder="ڤيولا">
+        </div>
+        <div class="field" style="margin-top:14px">
+          <label for="set-date">تاريخ بداية العلاقة</label>
+          <input id="set-date" type="date">
+          <span class="hint" style="font-size:.72rem;color:var(--text-muted)">بيتحكم في العدّاد بالصفحة الرئيسية</span>
+        </div>
+      </div>
+
+      <!-- Appearance -->
+      <div class="set-card">
+        <h3>🎨 الشكل</h3>
+        <div class="set-row">
+          <div><label>الوضع</label><span class="hint">نهاري / ليلي</span></div>
+          <button class="btn btn-ghost btn-sm" id="set-theme">تبديل</button>
+        </div>
+        <div style="margin-top:16px">
+          <label style="font-size:.88rem;font-weight:600">لون التمييز</label>
+          <div class="swatches" id="set-colors" style="margin-top:10px"></div>
+        </div>
+      </div>
+
+      <!-- Toggles -->
+      <div class="set-card">
+        <h3>⚙️ التحكم</h3>
+        <div class="set-row">
+          <div><label>الموسيقى</label><span class="hint">تشغيل/إيقاف مشغل الموسيقى</span></div>
+          <button class="switch" id="set-music" role="switch" aria-checked="true"></button>
+        </div>
+        <div class="set-row">
+          <div><label>المؤثرات</label><span class="hint">جزيئات، قلوب، وحركات الخلفية</span></div>
+          <button class="switch" id="set-fx" role="switch" aria-checked="true"></button>
+        </div>
+        <div class="field" style="margin-top:16px">
+          <label for="set-password">كلمة سر الغرفة السرية</label>
+          <input id="set-password" type="text" placeholder="violet">
+          <span class="hint" style="font-size:.72rem;color:var(--text-muted)">حماية محلية بسيطة فقط — ليست تشفيرًا حقيقيًا.</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="set-card">
+        <h3>🗂️ المحتوى</h3>
+        <div class="set-row">
+          <div><label>الرسايل</label><span class="hint">مسح كل الرسايل</span></div>
+          <button class="btn btn-ghost btn-sm btn-danger" id="btn-clear-letters">مسح</button>
+        </div>
+        <div class="set-row">
+          <div><label>الذكريات</label><span class="hint">مسح كل الصور والذكريات</span></div>
+          <button class="btn btn-ghost btn-sm btn-danger" id="btn-clear-memories">مسح</button>
+        </div>
+        <div class="set-row">
+          <div><label>الأسباب</label><span class="hint">إرجاع القائمة الافتراضية</span></div>
+          <button class="btn btn-ghost btn-sm" id="btn-reset-reasons">إرجاع</button>
+        </div>
+      </div>
+
+      <!-- Backup -->
+      <div class="set-card">
+        <h3>💾 نسخة احتياطية</h3>
+        <p class="muted small">صدّري كل البيانات كملف JSON، أو استوردي نسخة قديمة.</p>
+        <div class="set-actions">
+          <button class="btn btn-primary btn-sm" id="btn-export">تصدير</button>
+          <label class="btn btn-ghost btn-sm" for="import-file" style="cursor:pointer">استيراد</label>
+          <input type="file" id="import-file" accept="application/json" hidden>
+        </div>
+        <div class="set-actions">
+          <button class="btn btn-ghost btn-sm btn-danger" id="btn-reset-all">مسح كل حاجة</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../js/storage.js"></script>
+<script src="../js/animation-engine.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/settings.js"></script>
+</body>
+</html>

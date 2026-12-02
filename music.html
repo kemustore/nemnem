@@ -1,0 +1,84 @@
+<!-- pages/music.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1a0a2b">
+<title>Our Music — VIOLA</title>
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="music" data-root="../">
+<header id="site-nav"></header>
+
+<main class="page">
+  <section class="page-head">
+    <p class="eyebrow">PAGE 05 — OUR MUSIC</p>
+    <h1 class="page-title">موسيقانا</h1>
+    <p class="page-sub">أغاني بتتولد جوه المتصفح، وأغانيكي المحلية — كله أوفلاين.</p>
+  </section>
+
+  <section class="section">
+    <div class="panel">
+      <div class="player">
+        <div class="cover"><span class="cover-note" id="cover-note">🎵</span></div>
+
+        <div class="player-main">
+          <div>
+            <h2 class="now-title" id="now-title">اختاري أغنية</h2>
+            <p class="now-artist" id="now-artist">القائمة جاهزة</p>
+          </div>
+
+          <div class="progress-wrap">
+            <span id="time-current">0:00</span>
+            <div class="progress-bar" id="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+            <span id="time-total">0:00</span>
+          </div>
+
+          <div class="controls">
+            <button class="ctrl" id="btn-prev" aria-label="السابق">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM19 5.6v12.8L9.4 12z"/></svg>
+            </button>
+            <button class="ctrl play" id="btn-play" aria-label="تشغيل">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+            </button>
+            <button class="ctrl" id="btn-next" aria-label="التالي">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.6 5H18v14h-2.4zM5 5.6v12.8L14.6 12z"/></svg>
+            </button>
+          </div>
+
+          <div class="volume-row">
+            <span class="small muted">🔈</span>
+            <input type="range" id="volume" min="0" max="100" value="70" style="width:180px">
+            <span class="small muted">🔊</span>
+          </div>
+
+          <div class="toolbar" style="margin:0;justify-content:center">
+            <label class="btn btn-ghost btn-sm" for="music-file" style="cursor:pointer">+ أضيفي MP3 من جهازك</label>
+            <input type="file" id="music-file" accept="audio/*" multiple hidden>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Playlist</h2>
+    <div class="playlist" id="playlist"></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../js/storage.js"></script>
+<script src="../js/animation-engine.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/pages.js"></script>
+<script src="../js/music-player.js"></script>
+</body>
+</html>

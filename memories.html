@@ -1,0 +1,51 @@
+<!-- pages/memories.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1a0a2b">
+<title>Our Memories — VIOLA</title>
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="memories" data-root="../">
+<header id="site-nav"></header>
+
+<main class="page">
+  <section class="page-head">
+    <p class="eyebrow">PAGE 03 — OUR MEMORIES</p>
+    <h1 class="page-title">ذكرياتنا</h1>
+    <p class="page-sub">كل صورة هنا ليها حكاية، وكل حكاية ليها تاريخ.</p>
+  </section>
+
+  <section class="section">
+    <div class="toolbar">
+      <label class="btn btn-primary" for="mem-file" style="cursor:pointer">
+        + إضافة صورة
+      </label>
+      <input type="file" id="mem-file" accept="image/*" multiple hidden>
+      <button class="btn btn-ghost" id="mem-add">+ ذكرى بدون صورة</button>
+    </div>
+
+    <div class="mem-grid" id="mem-grid"></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Timeline الذكريات</h2>
+    <div class="timeline" id="mem-timeline"></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../js/storage.js"></script>
+<script src="../js/animation-engine.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>

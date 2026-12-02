@@ -1,0 +1,48 @@
+<!-- pages/gifts.html -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1a0a2b">
+<title>Gift For You — VIOLA</title>
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/main.css">
+<link rel="stylesheet" href="../css/animations.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="gifts" data-root="../">
+<header id="site-nav"></header>
+
+<main class="page">
+  <section class="page-head">
+    <p class="eyebrow">PAGE 09 — GIFT FOR YOU</p>
+    <h1 class="page-title">هديتك</h1>
+    <p class="page-sub">اضغطي على الصندوق... وافتحي اللي جواه.</p>
+  </section>
+
+  <section class="section">
+    <div class="panel" style="text-align:center">
+      <div class="gift-row" id="gift-row"></div>
+      <div class="gift-message" id="gift-message" style="display:none"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="toolbar">
+      <button class="btn btn-primary" id="gift-add">+ هدية جديدة</button>
+    </div>
+    <div class="gift-grid" id="gift-list"></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../js/storage.js"></script>
+<script src="../js/animation-engine.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/navigation.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>
