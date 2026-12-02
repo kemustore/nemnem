@@ -29,7 +29,7 @@
     var passInput = document.getElementById('set-password');
 
     if (nameInput) nameInput.value = s.name || 'ڤيولا';
-    if (dateInput) dateInput.value = s.startDate || '2023-02-14';
+    if (dateInput) dateInput.value = s.startDate || '2026-12-01';
     if (passInput) passInput.value = s.secretPassword || 'violet';
 
     if (nameInput) {
